@@ -1,0 +1,75 @@
+=== ANALYSE COMPLÈTE DU FICHIER TIFF ===
+Fichier : data/2000-2022/GLC_FCS30D_20002022_E0N50_Annual.tif
+Date d'analyse : 2025-10-30 11:41:18.620788
+====================================================================================================
+
+Nombre total d’IFDs (images/pages) : 1
+Ordre des octets : Little endian
+BigTIFF : Oui
+
+====================================================================================================
+
+📄 IFD 0
+----------------------------------------------------------------------------------------------------
+Dimensions              : (18554, 18554, 23)
+Dtype                   : uint8
+Compression              : LZW
+PhotometricInterpretation: MINISBLACK
+Samples per pixel        : 23
+Offset IFD               : 16
+Planar configuration     : 1
+
+--- TAGS INTERNES ---
+ImageWidth                     | Type: SHORT      | Valeur: 18554
+ImageLength                    | Type: SHORT      | Valeur: 18554
+BitsPerSample                  | Type: SHORT      | Valeur: (8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8) ... (23 valeurs)
+Compression                    | Type: SHORT      | Valeur: 5
+PhotometricInterpretation      | Type: SHORT      | Valeur: 1
+SamplesPerPixel                | Type: SHORT      | Valeur: 23
+PlanarConfiguration            | Type: SHORT      | Valeur: 1
+Predictor                      | Type: SHORT      | Valeur: 1
+TileWidth                      | Type: SHORT      | Valeur: 256
+TileLength                     | Type: SHORT      | Valeur: 256
+TileOffsets                    | Type: LONG8      | Valeur: (64648, 66910, 69172, 71434, 73696, 75967, 78229, 80509, 83685, 85950, 88212, 90514, 92776, 95994,
+    98278) ... (5329 valeurs)
+TileByteCounts                 | Type: LONG       | Valeur: (2262, 2262, 2262, 2262, 2271, 2262, 2280, 3176, 2265, 2262, 2302, 2262, 3218, 2284, 2268) ... (5329
+    valeurs)
+ExtraSamples                   | Type: SHORT      | Valeur: (<EXTRASAMPLE.UNSPECIFIED: 0>, <EXTRASAMPLE.UNSPECIFIED: 0>, <EXTRASAMPLE.UNSPECIFIED: 0>,
+    <EXTRASAMPLE.UNSPECIFIED: 0>, <EXTRASAMPLE.UNSPECIFIED: 0>, <EXTRASAMPLE.UNSPECIFIED: 0>,
+    <EXTRASAMPLE.UNSPECIFIED: 0>, <EXTRASAMPLE.UNSPECIFIED: 0>, <EXTRASAMPLE.UNSPECIFIED: 0>,
+    <EXTRASAMPLE.UNSPECIFIED: 0>, <EXTRASAMPLE.UNSPECIFIED: 0>, <EXTRASAMPLE.UNSPECIFIED: 0>,
+    <EXTRASAMPLE.UNSPECIFIED: 0>, <EXTRASAMPLE.UNSPECIFIED: 0>, <EXTRASAMPLE.UNSPECIFIED: 0>) ... (22
+    valeurs)
+SampleFormat                   | Type: SHORT      | Valeur: (<SAMPLEFORMAT.UINT: 1>, <SAMPLEFORMAT.UINT: 1>, <SAMPLEFORMAT.UINT: 1>, <SAMPLEFORMAT.UINT: 1>,
+    <SAMPLEFORMAT.UINT: 1>, <SAMPLEFORMAT.UINT: 1>, <SAMPLEFORMAT.UINT: 1>, <SAMPLEFORMAT.UINT: 1>,
+    <SAMPLEFORMAT.UINT: 1>, <SAMPLEFORMAT.UINT: 1>, <SAMPLEFORMAT.UINT: 1>, <SAMPLEFORMAT.UINT: 1>,
+    <SAMPLEFORMAT.UINT: 1>, <SAMPLEFORMAT.UINT: 1>, <SAMPLEFORMAT.UINT: 1>) ... (23 valeurs)
+ModelPixelScaleTag             | Type: DOUBLE     | Valeur: (0.0002694945852358564, 0.0002694945852358564, 0.0)
+ModelTiepointTag               | Type: DOUBLE     | Valeur: (0.0, 0.0, 0.0, 0.0, 50.0, 0.0)
+GeoKeyDirectoryTag             | Type: SHORT      | Valeur: (1, 1, 0, 7, 1024, 0, 1, 2, 1025, 0, 1, 1, 2048, 0, 1) ... (32 valeurs)
+GeoDoubleParamsTag             | Type: DOUBLE     | Valeur: (298.257223563, 6378137.0)
+GeoAsciiParamsTag              | Type: ASCII      | Valeur: WGS 84|
+
+--- TAGS GÉOSPATIAUX ---
+ModelPixelScaleTag             : (0.0002694945852358564, 0.0002694945852358564, 0.0)
+ModelTiepointTag               : (0.0, 0.0, 0.0, 0.0, 50.0, 0.0)
+GeoKeyDirectoryTag             : (1, 1, 0, 7, 1024, 0, 1, 2, 1025, 0, 1, 1, 2048, 0, 1, 4326, 2049, 34737, 7, 0, 2054, 0, 1, 9102,
+    2057, 34736, 1, 1, 2059, 34736, 1, 0)
+GeoDoubleParamsTag             : (298.257223563, 6378137.0)
+
+--- EXTRAIT DES DONNÉES RASTER ---
+[[210 210 210 210 210 210 210 210 210 210]
+ [210 210 210 210 210 210 210 210 210 210]
+ [210 210 210 210 210 210 210 210 210 210]
+ [210 210 210 210 210 210 210 210 210 210]
+ [210 210 210 210 210 210 210 210 210 210]
+ [210 210 210 210 210 210 210 210 210 210]
+ [210 210 210 210 210 210 210 210 210 210]
+ [210 210 210 210 210 210 210 210 210 210]
+ [210 210 210 210 210 210 210 210 210 210]
+ [210 210 210 210 210 210 210 210 210 210]]
+✅ Données raster extraites avec succès
+
+----------------------------------------------------------------------------------------------------
+
+=== FIN DE L'EXPLORATION ===

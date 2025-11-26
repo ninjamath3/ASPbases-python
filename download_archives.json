@@ -1,0 +1,871 @@
+{
+  "access": {
+    "embargo": {
+      "active": false,
+      "reason": null
+    },
+    "files": "public",
+    "record": "public",
+    "status": "open"
+  },
+  "created": "2023-08-15T12:58:14.311229+00:00",
+  "custom_fields": {},
+  "deletion_status": {
+    "is_deleted": false,
+    "status": "P"
+  },
+  "files": {
+    "count": 38,
+    "enabled": true,
+    "entries": {
+      "GLC_FCS30D UserGuides.pdf": {
+        "access": {
+          "hidden": false
+        },
+        "checksum": "md5:ce388f528fdbfb232f9941a39b383def",
+        "ext": "pdf",
+        "id": "4c9361ba-cec5-4b75-a102-d3c86a45e566",
+        "key": "GLC_FCS30D UserGuides.pdf",
+        "links": {
+          "content": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D%20UserGuides.pdf/content",
+          "iiif_api": "https://zenodo.org/api/iiif/record:8239305:GLC_FCS30D%20UserGuides.pdf/full/full/0/default.png",
+          "iiif_base": "https://zenodo.org/api/iiif/record:8239305:GLC_FCS30D%20UserGuides.pdf",
+          "iiif_canvas": "https://zenodo.org/api/iiif/record:8239305/canvas/GLC_FCS30D%20UserGuides.pdf",
+          "iiif_info": "https://zenodo.org/api/iiif/record:8239305:GLC_FCS30D%20UserGuides.pdf/info.json",
+          "self": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D%20UserGuides.pdf"
+        },
+        "metadata": null,
+        "mimetype": "application/pdf",
+        "size": 441301,
+        "storage_class": "L"
+      },
+      "GLC_FCS30D_19852022maps_E0-E5.zip": {
+        "access": {
+          "hidden": false
+        },
+        "checksum": "md5:ecd0c2a591b0250c191136d5683263f3",
+        "ext": "zip",
+        "id": "e1ab68bc-8f56-407c-8812-c2e2936754c9",
+        "key": "GLC_FCS30D_19852022maps_E0-E5.zip",
+        "links": {
+          "content": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_E0-E5.zip/content",
+          "self": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_E0-E5.zip"
+        },
+        "metadata": null,
+        "mimetype": "application/zip",
+        "size": 5084400811,
+        "storage_class": "L"
+      },
+      "GLC_FCS30D_19852022maps_E10-E15.zip": {
+        "access": {
+          "hidden": false
+        },
+        "checksum": "md5:780893a55d19b1c1d82b8d4a260ec4b1",
+        "ext": "zip",
+        "id": "1de5d084-314f-426e-845e-ff795c602a53",
+        "key": "GLC_FCS30D_19852022maps_E10-E15.zip",
+        "links": {
+          "content": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_E10-E15.zip/content",
+          "self": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_E10-E15.zip"
+        },
+        "metadata": null,
+        "mimetype": "application/zip",
+        "size": 8739899245,
+        "storage_class": "L"
+      },
+      "GLC_FCS30D_19852022maps_E100-E105.zip": {
+        "access": {
+          "hidden": false
+        },
+        "checksum": "md5:ace1a0a29bbddb72df54cbe35e1d53b3",
+        "ext": "zip",
+        "id": "e7aad520-5d20-47ff-a7e3-3ca6e4fca9c2",
+        "key": "GLC_FCS30D_19852022maps_E100-E105.zip",
+        "links": {
+          "content": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_E100-E105.zip/content",
+          "self": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_E100-E105.zip"
+        },
+        "metadata": null,
+        "mimetype": "application/zip",
+        "size": 8027620801,
+        "storage_class": "L"
+      },
+      "GLC_FCS30D_19852022maps_E110-E115.zip": {
+        "access": {
+          "hidden": false
+        },
+        "checksum": "md5:882f47f4dcc8733007827d6978e9316e",
+        "ext": "zip",
+        "id": "27eebae6-5e9e-429f-9340-7304f4b32708",
+        "key": "GLC_FCS30D_19852022maps_E110-E115.zip",
+        "links": {
+          "content": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_E110-E115.zip/content",
+          "self": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_E110-E115.zip"
+        },
+        "metadata": null,
+        "mimetype": "application/zip",
+        "size": 7803327662,
+        "storage_class": "L"
+      },
+      "GLC_FCS30D_19852022maps_E120-E125.zip": {
+        "access": {
+          "hidden": false
+        },
+        "checksum": "md5:d7fc5d6457eeb858b76fe10654c78f9c",
+        "ext": "zip",
+        "id": "640e81a2-81ee-4759-b20c-a7649ad13593",
+        "key": "GLC_FCS30D_19852022maps_E120-E125.zip",
+        "links": {
+          "content": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_E120-E125.zip/content",
+          "self": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_E120-E125.zip"
+        },
+        "metadata": null,
+        "mimetype": "application/zip",
+        "size": 7369692614,
+        "storage_class": "L"
+      },
+      "GLC_FCS30D_19852022maps_E130-E135.zip": {
+        "access": {
+          "hidden": false
+        },
+        "checksum": "md5:eb34606326c00db0c4e39d3f9cf329e8",
+        "ext": "zip",
+        "id": "3afb1db1-8ffe-441e-8e9c-879c94144d33",
+        "key": "GLC_FCS30D_19852022maps_E130-E135.zip",
+        "links": {
+          "content": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_E130-E135.zip/content",
+          "self": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_E130-E135.zip"
+        },
+        "metadata": null,
+        "mimetype": "application/zip",
+        "size": 6695877314,
+        "storage_class": "L"
+      },
+      "GLC_FCS30D_19852022maps_E140-E145.zip": {
+        "access": {
+          "hidden": false
+        },
+        "checksum": "md5:492bfca297138e14f772089a9e97d548",
+        "ext": "zip",
+        "id": "1aa72935-6c85-40d3-8b99-92dff3eb5be1",
+        "key": "GLC_FCS30D_19852022maps_E140-E145.zip",
+        "links": {
+          "content": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_E140-E145.zip/content",
+          "self": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_E140-E145.zip"
+        },
+        "metadata": null,
+        "mimetype": "application/zip",
+        "size": 7726454964,
+        "storage_class": "L"
+      },
+      "GLC_FCS30D_19852022maps_E150-E155.zip": {
+        "access": {
+          "hidden": false
+        },
+        "checksum": "md5:a2d83993d270e9bb6bbc227db214ddd6",
+        "ext": "zip",
+        "id": "fce9d62b-e797-4dc7-9758-35b6e2fb041d",
+        "key": "GLC_FCS30D_19852022maps_E150-E155.zip",
+        "links": {
+          "content": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_E150-E155.zip/content",
+          "self": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_E150-E155.zip"
+        },
+        "metadata": null,
+        "mimetype": "application/zip",
+        "size": 1918768625,
+        "storage_class": "L"
+      },
+      "GLC_FCS30D_19852022maps_E160-E165.zip": {
+        "access": {
+          "hidden": false
+        },
+        "checksum": "md5:3129f5d23ef86e5ffb82734daf0c2975",
+        "ext": "zip",
+        "id": "ed968451-480c-42d5-99c8-bdb75765346b",
+        "key": "GLC_FCS30D_19852022maps_E160-E165.zip",
+        "links": {
+          "content": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_E160-E165.zip/content",
+          "self": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_E160-E165.zip"
+        },
+        "metadata": null,
+        "mimetype": "application/zip",
+        "size": 937775898,
+        "storage_class": "L"
+      },
+      "GLC_FCS30D_19852022maps_E170-E175.zip": {
+        "access": {
+          "hidden": false
+        },
+        "checksum": "md5:3626954cc8934f7445653bccbc84f45b",
+        "ext": "zip",
+        "id": "4e073196-c0a0-4b1f-9118-66b0224214f4",
+        "key": "GLC_FCS30D_19852022maps_E170-E175.zip",
+        "links": {
+          "content": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_E170-E175.zip/content",
+          "self": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_E170-E175.zip"
+        },
+        "metadata": null,
+        "mimetype": "application/zip",
+        "size": 983656106,
+        "storage_class": "L"
+      },
+      "GLC_FCS30D_19852022maps_E20-E25.zip": {
+        "access": {
+          "hidden": false
+        },
+        "checksum": "md5:d957af31c763b22769abfdc0b5bf074c",
+        "ext": "zip",
+        "id": "d2c94498-2719-483d-a909-78b1ba6c0d44",
+        "key": "GLC_FCS30D_19852022maps_E20-E25.zip",
+        "links": {
+          "content": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_E20-E25.zip/content",
+          "self": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_E20-E25.zip"
+        },
+        "metadata": null,
+        "mimetype": "application/zip",
+        "size": 10316193876,
+        "storage_class": "L"
+      },
+      "GLC_FCS30D_19852022maps_E30-E35.zip": {
+        "access": {
+          "hidden": false
+        },
+        "checksum": "md5:a35bcf6b42ad5e7400bb65ec6339c87d",
+        "ext": "zip",
+        "id": "a6d58df5-2800-41ad-8df9-b340b3670254",
+        "key": "GLC_FCS30D_19852022maps_E30-E35.zip",
+        "links": {
+          "content": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_E30-E35.zip/content",
+          "self": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_E30-E35.zip"
+        },
+        "metadata": null,
+        "mimetype": "application/zip",
+        "size": 11628165068,
+        "storage_class": "L"
+      },
+      "GLC_FCS30D_19852022maps_E40-E45.zip": {
+        "access": {
+          "hidden": false
+        },
+        "checksum": "md5:2b4db7e323729d4973e566b4cfae1a6f",
+        "ext": "zip",
+        "id": "e2dac848-fec1-4a20-bb3e-d1ccbb651777",
+        "key": "GLC_FCS30D_19852022maps_E40-E45.zip",
+        "links": {
+          "content": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_E40-E45.zip/content",
+          "self": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_E40-E45.zip"
+        },
+        "metadata": null,
+        "mimetype": "application/zip",
+        "size": 8011713329,
+        "storage_class": "L"
+      },
+      "GLC_FCS30D_19852022maps_E50-E55.zip": {
+        "access": {
+          "hidden": false
+        },
+        "checksum": "md5:a83fe842cd2ee4d8f41cd17b5f80b2d1",
+        "ext": "zip",
+        "id": "c2b5d7fe-dde1-4f22-ba01-22858340c3ab",
+        "key": "GLC_FCS30D_19852022maps_E50-E55.zip",
+        "links": {
+          "content": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_E50-E55.zip/content",
+          "self": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_E50-E55.zip"
+        },
+        "metadata": null,
+        "mimetype": "application/zip",
+        "size": 5518632315,
+        "storage_class": "L"
+      },
+      "GLC_FCS30D_19852022maps_E60-E65.zip": {
+        "access": {
+          "hidden": false
+        },
+        "checksum": "md5:aee24dc28edcd3e51cbeb8e1847f86c1",
+        "ext": "zip",
+        "id": "1bfe3206-9b1a-432a-994d-913a6b947863",
+        "key": "GLC_FCS30D_19852022maps_E60-E65.zip",
+        "links": {
+          "content": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_E60-E65.zip/content",
+          "self": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_E60-E65.zip"
+        },
+        "metadata": null,
+        "mimetype": "application/zip",
+        "size": 7472098868,
+        "storage_class": "L"
+      },
+      "GLC_FCS30D_19852022maps_E70-E75.zip": {
+        "access": {
+          "hidden": false
+        },
+        "checksum": "md5:146eca997ddc81679c3873e60732ece4",
+        "ext": "zip",
+        "id": "84e46818-6409-4118-9d4f-a4f7f5631053",
+        "key": "GLC_FCS30D_19852022maps_E70-E75.zip",
+        "links": {
+          "content": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_E70-E75.zip/content",
+          "self": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_E70-E75.zip"
+        },
+        "metadata": null,
+        "mimetype": "application/zip",
+        "size": 8996098120,
+        "storage_class": "L"
+      },
+      "GLC_FCS30D_19852022maps_E80-E85.zip": {
+        "access": {
+          "hidden": false
+        },
+        "checksum": "md5:be81fc893f9a811857f06a8aad30ebb1",
+        "ext": "zip",
+        "id": "8583fc81-51e2-40cd-8aa8-0cd83b3d3484",
+        "key": "GLC_FCS30D_19852022maps_E80-E85.zip",
+        "links": {
+          "content": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_E80-E85.zip/content",
+          "self": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_E80-E85.zip"
+        },
+        "metadata": null,
+        "mimetype": "application/zip",
+        "size": 6888586512,
+        "storage_class": "L"
+      },
+      "GLC_FCS30D_19852022maps_E90-E95.zip": {
+        "access": {
+          "hidden": false
+        },
+        "checksum": "md5:1beb43ca8dab3529f54250acde4dd054",
+        "ext": "zip",
+        "id": "5fad854a-d379-4b0e-848f-254553970d13",
+        "key": "GLC_FCS30D_19852022maps_E90-E95.zip",
+        "links": {
+          "content": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_E90-E95.zip/content",
+          "self": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_E90-E95.zip"
+        },
+        "metadata": null,
+        "mimetype": "application/zip",
+        "size": 6237217220,
+        "storage_class": "L"
+      },
+      "GLC_FCS30D_19852022maps_W105-W110.zip": {
+        "access": {
+          "hidden": false
+        },
+        "checksum": "md5:7506b4d337f6abd220eadc82dac16fe5",
+        "ext": "zip",
+        "id": "da4bf8ec-08a5-46ed-a5e2-577958faf822",
+        "key": "GLC_FCS30D_19852022maps_W105-W110.zip",
+        "links": {
+          "content": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_W105-W110.zip/content",
+          "self": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_W105-W110.zip"
+        },
+        "metadata": null,
+        "mimetype": "application/zip",
+        "size": 7562933877,
+        "storage_class": "L"
+      },
+      "GLC_FCS30D_19852022maps_W115-W120.zip": {
+        "access": {
+          "hidden": false
+        },
+        "checksum": "md5:8e53dfca6969dc504718c46a2c17a5bc",
+        "ext": "zip",
+        "id": "5fc12d15-27ff-4e20-8a75-1516e2743c7b",
+        "key": "GLC_FCS30D_19852022maps_W115-W120.zip",
+        "links": {
+          "content": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_W115-W120.zip/content",
+          "self": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_W115-W120.zip"
+        },
+        "metadata": null,
+        "mimetype": "application/zip",
+        "size": 6484230474,
+        "storage_class": "L"
+      },
+      "GLC_FCS30D_19852022maps_W125-W130.zip": {
+        "access": {
+          "hidden": false
+        },
+        "checksum": "md5:d3d2f416fc9d15335437d6cdc36c4110",
+        "ext": "zip",
+        "id": "2482463c-dedd-4bfe-af4a-54e875a9ac46",
+        "key": "GLC_FCS30D_19852022maps_W125-W130.zip",
+        "links": {
+          "content": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_W125-W130.zip/content",
+          "self": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_W125-W130.zip"
+        },
+        "metadata": null,
+        "mimetype": "application/zip",
+        "size": 3026160348,
+        "storage_class": "L"
+      },
+      "GLC_FCS30D_19852022maps_W135-W140.zip": {
+        "access": {
+          "hidden": false
+        },
+        "checksum": "md5:bb5791f30643b4f66f87a3d0d9fd439a",
+        "ext": "zip",
+        "id": "84cd9ee0-073c-408b-9385-52a7e2ce357e",
+        "key": "GLC_FCS30D_19852022maps_W135-W140.zip",
+        "links": {
+          "content": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_W135-W140.zip/content",
+          "self": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_W135-W140.zip"
+        },
+        "metadata": null,
+        "mimetype": "application/zip",
+        "size": 1022050121,
+        "storage_class": "L"
+      },
+      "GLC_FCS30D_19852022maps_W145-W150.zip": {
+        "access": {
+          "hidden": false
+        },
+        "checksum": "md5:487f0bda964e3a7620d73ba804ebf0ef",
+        "ext": "zip",
+        "id": "ffd2870a-2932-42ed-966e-67fc7732e1b7",
+        "key": "GLC_FCS30D_19852022maps_W145-W150.zip",
+        "links": {
+          "content": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_W145-W150.zip/content",
+          "self": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_W145-W150.zip"
+        },
+        "metadata": null,
+        "mimetype": "application/zip",
+        "size": 1066991839,
+        "storage_class": "L"
+      },
+      "GLC_FCS30D_19852022maps_W15-W20.zip": {
+        "access": {
+          "hidden": false
+        },
+        "checksum": "md5:3160478192fd004c534a8aca9fefe6e2",
+        "ext": "zip",
+        "id": "cb221450-ae65-4e54-beef-85c7793740e8",
+        "key": "GLC_FCS30D_19852022maps_W15-W20.zip",
+        "links": {
+          "content": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_W15-W20.zip/content",
+          "self": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_W15-W20.zip"
+        },
+        "metadata": null,
+        "mimetype": "application/zip",
+        "size": 1123501328,
+        "storage_class": "L"
+      },
+      "GLC_FCS30D_19852022maps_W155-W160.zip": {
+        "access": {
+          "hidden": false
+        },
+        "checksum": "md5:d4385d469f040ccb10efeca697297c82",
+        "ext": "zip",
+        "id": "1d6677a6-78ba-4f3d-b249-ddc94ab33dab",
+        "key": "GLC_FCS30D_19852022maps_W155-W160.zip",
+        "links": {
+          "content": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_W155-W160.zip/content",
+          "self": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_W155-W160.zip"
+        },
+        "metadata": null,
+        "mimetype": "application/zip",
+        "size": 1100087384,
+        "storage_class": "L"
+      },
+      "GLC_FCS30D_19852022maps_W165-W170.zip": {
+        "access": {
+          "hidden": false
+        },
+        "checksum": "md5:0f2338093cbfe6428d5099d5cdf558c3",
+        "ext": "zip",
+        "id": "44121316-a84e-4abb-80e8-9282d55ab492",
+        "key": "GLC_FCS30D_19852022maps_W165-W170.zip",
+        "links": {
+          "content": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_W165-W170.zip/content",
+          "self": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_W165-W170.zip"
+        },
+        "metadata": null,
+        "mimetype": "application/zip",
+        "size": 553789989,
+        "storage_class": "L"
+      },
+      "GLC_FCS30D_19852022maps_W175-W180.zip": {
+        "access": {
+          "hidden": false
+        },
+        "checksum": "md5:c08709165b8f07a19d861cc5a5afe876",
+        "ext": "zip",
+        "id": "f77e335e-738f-4bd3-88f7-0e920be73ea4",
+        "key": "GLC_FCS30D_19852022maps_W175-W180.zip",
+        "links": {
+          "content": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_W175-W180.zip/content",
+          "self": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_W175-W180.zip"
+        },
+        "metadata": null,
+        "mimetype": "application/zip",
+        "size": 220928112,
+        "storage_class": "L"
+      },
+      "GLC_FCS30D_19852022maps_W25-W30.zip": {
+        "access": {
+          "hidden": false
+        },
+        "checksum": "md5:0fec458244fbc4abe6d5c7df38516714",
+        "ext": "zip",
+        "id": "5d515208-98ea-4259-881a-2213223362e1",
+        "key": "GLC_FCS30D_19852022maps_W25-W30.zip",
+        "links": {
+          "content": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_W25-W30.zip/content",
+          "self": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_W25-W30.zip"
+        },
+        "metadata": null,
+        "mimetype": "application/zip",
+        "size": 626274260,
+        "storage_class": "L"
+      },
+      "GLC_FCS30D_19852022maps_W35-W40.zip": {
+        "access": {
+          "hidden": false
+        },
+        "checksum": "md5:ca04e7b5ad0534154827e1260e2ad671",
+        "ext": "zip",
+        "id": "421b9f69-7849-4f7c-8131-216b906d60e1",
+        "key": "GLC_FCS30D_19852022maps_W35-W40.zip",
+        "links": {
+          "content": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_W35-W40.zip/content",
+          "self": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_W35-W40.zip"
+        },
+        "metadata": null,
+        "mimetype": "application/zip",
+        "size": 1133806396,
+        "storage_class": "L"
+      },
+      "GLC_FCS30D_19852022maps_W45-W50.zip": {
+        "access": {
+          "hidden": false
+        },
+        "checksum": "md5:93d45cbef5971eb8ccd1ae6c79055590",
+        "ext": "zip",
+        "id": "e728f122-3164-4ee7-8ccc-e4c28850dfef",
+        "key": "GLC_FCS30D_19852022maps_W45-W50.zip",
+        "links": {
+          "content": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_W45-W50.zip/content",
+          "self": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_W45-W50.zip"
+        },
+        "metadata": null,
+        "mimetype": "application/zip",
+        "size": 5348949363,
+        "storage_class": "L"
+      },
+      "GLC_FCS30D_19852022maps_W5-W10.zip": {
+        "access": {
+          "hidden": false
+        },
+        "checksum": "md5:e247571d7a094ed5bd0e37bca3cb9071",
+        "ext": "zip",
+        "id": "30a566aa-de44-4183-8855-ddfdfb5240af",
+        "key": "GLC_FCS30D_19852022maps_W5-W10.zip",
+        "links": {
+          "content": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_W5-W10.zip/content",
+          "self": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_W5-W10.zip"
+        },
+        "metadata": null,
+        "mimetype": "application/zip",
+        "size": 4290194127,
+        "storage_class": "L"
+      },
+      "GLC_FCS30D_19852022maps_W55-W60.zip": {
+        "access": {
+          "hidden": false
+        },
+        "checksum": "md5:f5830514566f5c826f3bb46346424f1b",
+        "ext": "zip",
+        "id": "f60b3ee8-3d02-4a84-965f-e1cc937f1406",
+        "key": "GLC_FCS30D_19852022maps_W55-W60.zip",
+        "links": {
+          "content": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_W55-W60.zip/content",
+          "self": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_W55-W60.zip"
+        },
+        "metadata": null,
+        "mimetype": "application/zip",
+        "size": 8273928320,
+        "storage_class": "L"
+      },
+      "GLC_FCS30D_19852022maps_W65-W70.zip": {
+        "access": {
+          "hidden": false
+        },
+        "checksum": "md5:bb104af970127e93b576dc541f795d07",
+        "ext": "zip",
+        "id": "7c147019-ae1c-43f5-aebf-2febf258a4e7",
+        "key": "GLC_FCS30D_19852022maps_W65-W70.zip",
+        "links": {
+          "content": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_W65-W70.zip/content",
+          "self": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_W65-W70.zip"
+        },
+        "metadata": null,
+        "mimetype": "application/zip",
+        "size": 8429373759,
+        "storage_class": "L"
+      },
+      "GLC_FCS30D_19852022maps_W75-W80.zip": {
+        "access": {
+          "hidden": false
+        },
+        "checksum": "md5:1dae67b83cc20d6afacec8db18014d05",
+        "ext": "zip",
+        "id": "19feed58-90c0-44fa-9817-6488638cc53a",
+        "key": "GLC_FCS30D_19852022maps_W75-W80.zip",
+        "links": {
+          "content": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_W75-W80.zip/content",
+          "self": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_W75-W80.zip"
+        },
+        "metadata": null,
+        "mimetype": "application/zip",
+        "size": 7285033745,
+        "storage_class": "L"
+      },
+      "GLC_FCS30D_19852022maps_W85-W90.zip": {
+        "access": {
+          "hidden": false
+        },
+        "checksum": "md5:81afa22d3f8f699d5f5073744fc74a2a",
+        "ext": "zip",
+        "id": "9cb1b210-f298-4a4f-a66e-b26a9b1d5689",
+        "key": "GLC_FCS30D_19852022maps_W85-W90.zip",
+        "links": {
+          "content": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_W85-W90.zip/content",
+          "self": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_W85-W90.zip"
+        },
+        "metadata": null,
+        "mimetype": "application/zip",
+        "size": 7193249111,
+        "storage_class": "L"
+      },
+      "GLC_FCS30D_19852022maps_W95-W100.zip": {
+        "access": {
+          "hidden": false
+        },
+        "checksum": "md5:f89bea35eb9c4b97928b3ed32f980e0b",
+        "ext": "zip",
+        "id": "913792c8-5c85-40ce-9e52-f739d208eedd",
+        "key": "GLC_FCS30D_19852022maps_W95-W100.zip",
+        "links": {
+          "content": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_W95-W100.zip/content",
+          "self": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_19852022maps_W95-W100.zip"
+        },
+        "metadata": null,
+        "mimetype": "application/zip",
+        "size": 9302529855,
+        "storage_class": "L"
+      },
+      "GLC_FCS30D_legend.lyr": {
+        "access": {
+          "hidden": false
+        },
+        "checksum": "md5:0c0f27bfb1197f830193532bf69d06a0",
+        "ext": "lyr",
+        "id": "6959fd89-798c-46fc-aa3f-567778e6c05a",
+        "key": "GLC_FCS30D_legend.lyr",
+        "links": {
+          "content": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_legend.lyr/content",
+          "self": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D_legend.lyr"
+        },
+        "metadata": null,
+        "mimetype": "application/octet-stream",
+        "size": 15872,
+        "storage_class": "L"
+      }
+    },
+    "order": [],
+    "total_bytes": 194400648929
+  },
+  "id": "8239305",
+  "is_draft": false,
+  "is_published": true,
+  "links": {
+    "access": "https://zenodo.org/api/records/8239305/access",
+    "access_grants": "https://zenodo.org/api/records/8239305/access/grants",
+    "access_links": "https://zenodo.org/api/records/8239305/access/links",
+    "access_request": "https://zenodo.org/api/records/8239305/access/request",
+    "access_users": "https://zenodo.org/api/records/8239305/access/users",
+    "archive": "https://zenodo.org/api/records/8239305/files-archive",
+    "archive_media": "https://zenodo.org/api/records/8239305/media-files-archive",
+    "communities": "https://zenodo.org/api/records/8239305/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/8239305/communities-suggestions",
+    "doi": "https://doi.org/10.5281/zenodo.8239305",
+    "draft": "https://zenodo.org/api/records/8239305/draft",
+    "files": "https://zenodo.org/api/records/8239305/files",
+    "latest": "https://zenodo.org/api/records/8239305/versions/latest",
+    "latest_html": "https://zenodo.org/records/8239305/latest",
+    "media_files": "https://zenodo.org/api/records/8239305/media-files",
+    "parent": "https://zenodo.org/api/records/8239304",
+    "parent_doi": "https://doi.org/10.5281/zenodo.8239304",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.8239304",
+    "parent_html": "https://zenodo.org/records/8239304",
+    "preview_html": "https://zenodo.org/records/8239305?preview=1",
+    "request_deletion": "https://zenodo.org/api/records/8239305/request-deletion",
+    "requests": "https://zenodo.org/api/records/8239305/requests",
+    "reserve_doi": "https://zenodo.org/api/records/8239305/draft/pids/doi",
+    "self": "https://zenodo.org/api/records/8239305",
+    "self_doi": "https://doi.org/10.5281/zenodo.8239305",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.8239305",
+    "self_html": "https://zenodo.org/records/8239305",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:8239305/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:8239305/sequence/default",
+    "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:8239305:GLC_FCS30D%20UserGuides.pdf/full/%5E10,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:8239305:GLC_FCS30D%20UserGuides.pdf/full/%5E100,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:8239305:GLC_FCS30D%20UserGuides.pdf/full/%5E1200,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:8239305:GLC_FCS30D%20UserGuides.pdf/full/%5E250,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:8239305:GLC_FCS30D%20UserGuides.pdf/full/%5E50,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:8239305:GLC_FCS30D%20UserGuides.pdf/full/%5E750,/0/default.jpg"
+    },
+    "versions": "https://zenodo.org/api/records/8239305/versions"
+  },
+  "media_files": {
+    "count": 1,
+    "enabled": true,
+    "entries": {
+      "GLC_FCS30D UserGuides.pdf.ptif": {
+        "access": {
+          "hidden": true
+        },
+        "ext": "ptif",
+        "id": "8297286d-6522-44a6-b5a7-e9303ec28369",
+        "key": "GLC_FCS30D UserGuides.pdf.ptif",
+        "links": {
+          "content": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D%20UserGuides.pdf.ptif/content",
+          "self": "https://zenodo.org/api/records/8239305/files/GLC_FCS30D%20UserGuides.pdf.ptif"
+        },
+        "metadata": null,
+        "mimetype": "application/octet-stream",
+        "processor": {
+          "source_file_id": "4c9361ba-cec5-4b75-a102-d3c86a45e566",
+          "status": "finished",
+          "type": "image-tiles"
+        },
+        "size": 0,
+        "storage_class": "L"
+      }
+    },
+    "order": [],
+    "total_bytes": 0
+  },
+  "metadata": {
+    "creators": [
+      {
+        "affiliations": [
+          {
+            "name": "Aerospace Information Research Institute, Chinese Academy of Sciences"
+          }
+        ],
+        "person_or_org": {
+          "family_name": "Liangyun Liu",
+          "name": "Liangyun Liu",
+          "type": "personal"
+        }
+      },
+      {
+        "affiliations": [
+          {
+            "name": "Aerospace Information Research Institute, Chinese Academy of Sciences"
+          }
+        ],
+        "person_or_org": {
+          "family_name": "Xiao Zhang",
+          "name": "Xiao Zhang",
+          "type": "personal"
+        }
+      },
+      {
+        "affiliations": [
+          {
+            "name": "Aerospace Information Research Institute, Chinese Academy of Sciences"
+          }
+        ],
+        "person_or_org": {
+          "family_name": "Tingting Zhao",
+          "name": "Tingting Zhao",
+          "type": "personal"
+        }
+      }
+    ],
+    "description": "<p>GLC_FCS30D is the first global fine land cover dynamic product at a 30-meter resolution that adopts continuous change detection. It utilizes a refined classification system containing 35 land-cover categories and covers the time span from 1985 to 2022. Before the year 2000, the update cycle was every 5 years, while after 2000, it is updated annually. In specific, it developed by combining the continuous change detection method, local adaptive updating models and the spatiotemporal optimization algorithm from dense time-series Landsat imagery, and was validated to achieve an overall accuracy of 80.88% (&plusmn;0.27%) for the basic classification system 10 major land-cover types) and 73.24% (&plusmn;0.30%) for the LCCS level-1 validation system (17 LCCS land-cover types).</p>\n\n<p>The GLC_FCS30D has been compressed into 36 zip files, and<strong> <em>the details about the GLC_FCS30D can be found in the User&#39;s guides.</em></strong></p>",
+    "publication_date": "2023-08-11",
+    "publisher": "Zenodo",
+    "resource_type": {
+      "id": "dataset",
+      "title": {
+        "de": "Datensatz",
+        "en": "Dataset"
+      }
+    },
+    "rights": [
+      {
+        "description": {
+          "en": "The Creative Commons Attribution license allows re-distribution and re-use of a licensed work on the condition that the creator is appropriately credited."
+        },
+        "icon": "cc-by-icon",
+        "id": "cc-by-4.0",
+        "props": {
+          "scheme": "spdx",
+          "url": "https://creativecommons.org/licenses/by/4.0/legalcode"
+        },
+        "title": {
+          "en": "Creative Commons Attribution 4.0 International"
+        }
+      }
+    ],
+    "title": "GLC_FCS30D: the first global 30-m land-cover dynamic monitoring product with fine classification system from 1985 to 2022"
+  },
+  "parent": {
+    "access": {
+      "owned_by": {
+        "user": "595829"
+      },
+      "settings": {
+        "accept_conditions_text": null,
+        "allow_guest_requests": false,
+        "allow_user_requests": false,
+        "secret_link_expiration": 0
+      }
+    },
+    "communities": {},
+    "id": "8239304",
+    "pids": {
+      "doi": {
+        "client": "datacite",
+        "identifier": "10.5281/zenodo.8239304",
+        "provider": "datacite"
+      }
+    }
+  },
+  "pids": {
+    "doi": {
+      "client": "datacite",
+      "identifier": "10.5281/zenodo.8239305",
+      "provider": "datacite"
+    },
+    "oai": {
+      "identifier": "oai:zenodo.org:8239305",
+      "provider": "oai"
+    }
+  },
+  "revision_id": 5,
+  "stats": {
+    "all_versions": {
+      "data_volume": 1.0024661664262388e+16,
+      "downloads": 1713864,
+      "unique_downloads": 225848,
+      "unique_views": 41713,
+      "views": 48773
+    },
+    "this_version": {
+      "data_volume": 9837489345092076.0,
+      "downloads": 1666101,
+      "unique_downloads": 209234,
+      "unique_views": 38410,
+      "views": 44839
+    }
+  },
+  "status": "published",
+  "swh": {},
+  "updated": "2024-07-11T13:10:28.866664+00:00",
+  "versions": {
+    "index": 1,
+    "is_latest": false
+  }
+}
